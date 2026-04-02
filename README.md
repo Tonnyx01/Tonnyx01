@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Tonny 👋
 
-<!--
-**Tonnyx01/Tonnyx01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=Tonnyx01.Tonnyx01)
 
-Here are some ideas to get you started:
+> 3rd Year Computer Science Student · Software Engineering Track · Dar es Salaam 🇹🇿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🔭 Currently building **FinTrack PRO** — a financial tracking app (web + mobile)
+- 🌱 Currently learning **React, TypeScript, Capacitor (mobile), Node.js**
+- 💬 Ask me about **PHP, React, Web Development, Software Engineering**
+- 📫 Reach me via GitHub · Open to collaborations
+- ⚡ Fun fact: I turn caffeine into code
